@@ -9,9 +9,6 @@ const ROOMS = [
   { id: "Bedroom 2", name: "Bedroom 2", field: 4, colour: "#1c7ed6" },
   { id: "Box Room", name: "Box Room", field: 5, colour: "#1c7ed6" },
   { id: "Attic", name: "Attic", field: 6, colour: "#1c7ed6" },
-  { id: "Bathroom", name: "Bathroom", field: 7, colour: "#1c7ed6" },
-  { id: "WC", name: "WC", field: 8, colour: "#1c7ed6" },
-  { id: "Sitting Room", name: "Sitting Room", field: 9, colour: "#1c7ed6" },
-  { id: "Landing", name: "Landing", field: 10, colour: "#1c7ed6" },
-  { id: "Hall", name: "Hall", field: 11, colour: "#1c7ed6" },
-];
+  { id: "Sitting Room", name: "Sitting Room", field: 7, colour: "#1c7ed6" },
+  { id: "Bathroom", name: "Bathroom", field: 8, colour: "#1c7ed6" },
+  ];
