@@ -93,7 +93,7 @@ function createChart() {
           ticks: { maxTicksLimit: 7 },
         },
         y: {
-          suggestedMin: -10,
+          suggestedMin: -5,
           title: { display: true, text: "Temperature (°C)" },
           ticks: { callback: v => `${v} °C` },
         },
